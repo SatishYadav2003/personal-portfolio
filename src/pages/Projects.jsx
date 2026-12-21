@@ -3,10 +3,30 @@ const book = "/bookStore.jpg";
 const MovieStore = "/MovieStore.png";
 const Compiler = "/Compiler.png";
 const personalPortfolio = "/personalPortfolio.jpg";
+const popkorn = "/popkorn-dl.jpg";
 
 import { motion } from "framer-motion";
 
 const projectData = [
+  {
+    image: popkorn,
+    title: "POPKORN — Terminal Media Downloader",
+    github: "https://github.com/SatishYadav2003/popkorn-dl.git",
+    description:
+      "A full-screen terminal app that drives the @iPapkornX2bot Telegram bot for you — type a title, pick a result with the arrow keys, and the file either downloads with a live progress bar or streams straight into a video player without being saved. Downloads are pulled from Saved Messages in 4 parallel pieces (~5x faster than a single stream), resume after Ctrl+C, and the app deletes its own Telegram messages once it is done. Tab switches to a second source, MovieBox, which it talks to the way the Android app does — signed HMAC requests, a session cookie for the CDN and a DASH manifest muxed back together. The same pixel-identical app ships twice, in Node.js and Python, over one shared config and theme layer.",
+    technologies: [
+      "Python",
+      "Node.js",
+      "Telethon",
+      "GramJS",
+      "Telegram API",
+      "MovieBox API",
+      "DASH",
+      "FFmpeg",
+      "Terminal UI",
+      "Termux",
+    ],
+  },
   {
     image: MovieStore,
     title: "Movie Store",
