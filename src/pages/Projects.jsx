@@ -1,8 +1,8 @@
-import authentication from "/public/advancedAuthenticationSystem.jpg";
-import book from "/public/bookStore.jpg";
-import MovieStore from "/public/MovieStore.png";
-import Compiler from "/public/Compiler.png";
-import personalPortfolio from "/public/personalPortfolio.jpg";
+const authentication = "/advancedAuthenticationSystem.jpg";
+const book = "/bookStore.jpg";
+const MovieStore = "/MovieStore.png";
+const Compiler = "/Compiler.png";
+const personalPortfolio = "/personalPortfolio.jpg";
 
 import { motion } from "framer-motion";
 
