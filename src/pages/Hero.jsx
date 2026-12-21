@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import satish from "/public/satishyadav.jpg";
+const satish = "/satishyadav.jpg";
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
 import ClipLoader from "react-spinners/ClipLoader";
