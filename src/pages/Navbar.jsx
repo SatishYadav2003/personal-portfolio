@@ -48,6 +48,13 @@ function Navbar() {
           <span className={spanClasses.join(" ")}></span>
         </a>
         <a
+          href="#experience"
+          className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 relative group"
+        >
+          <li>Experience</li>
+          <span className={spanClasses.join(" ")}></span>
+        </a>
+        <a
           href="#project"
           className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 relative group"
         >
@@ -139,6 +146,14 @@ function Navbar() {
             className="cursor-pointer opacity-70 transition-all  hover:opacity-100"
           >
             <li>Tech</li>
+          </a>
+
+          <a
+            href="#experience"
+            onClick={handleMenuReaction}
+            className="cursor-pointer opacity-70 transition-all  hover:opacity-100"
+          >
+            <li>Experience</li>
           </a>
 
           <a

@@ -2,6 +2,7 @@ import React from "react";
 import Navbar from "./pages/Navbar.jsx";
 import Hero from "./pages/Hero.jsx";
 import Tech from "./pages/Tech.jsx";
+import Experience from "./pages/Experience.jsx";
 import Projects from "./pages/Projects.jsx";
 import Contact from "./pages/Contact.jsx";
 import { Toaster } from "react-hot-toast";
@@ -14,6 +15,7 @@ function App() {
         <Navbar />
         <Hero />
         <Tech />
+        <Experience />
         <Projects />
         <Contact />
       </main>
