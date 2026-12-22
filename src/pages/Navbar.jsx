@@ -1,7 +1,8 @@
 import React, { useState } from "react";
-import { BsYoutube, BsGithub, BsInstagram, BsFacebook } from "react-icons/bs";
+import { BsYoutube, BsGithub, BsLinkedin, BsDownload, BsEye } from "react-icons/bs";
 import { BiX, BiMenu } from "react-icons/bi";
 import { motion } from "framer-motion";
+import { RESUME_URL, RESUME_FILE_NAME } from "../resume.js";
 
 function Navbar() {
   const spanClasses = [
@@ -24,7 +25,7 @@ function Navbar() {
   };
 
   return (
-    <div className="fixed top-0 z-10 flex w-full items-center justify-between border-b border-b-gray-700 bg-black/70 px-16 py-6 text-white backdrop-blur-md md:justify-evenly">
+    <div className="fixed top-0 z-10 flex w-full items-center justify-between border-b border-b-gray-700 bg-black/70 px-16 py-6 text-white backdrop-blur-md md:justify-evenly md:px-6 lg:px-16">
       <a
         href="#home"
         className="bg-gradient-to-r from-blue-500 to-pink-500 text-transparent bg-clip-text opacity-80 text-3xl font-semibold transition-all  duration-300 hover:opacity-100"
@@ -32,7 +33,7 @@ function Navbar() {
         Satish
       </a>
 
-      <ul className="hidden md:flex gap-8 ">
+      <ul className="hidden md:flex gap-5 lg:gap-8">
         <a
           href="#home"
           className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 relative group "
@@ -70,7 +71,7 @@ function Navbar() {
         </a>
       </ul>
 
-      <ul className="hidden md:flex gap-6">
+      <ul className="hidden md:flex items-center gap-4 lg:gap-6">
         <a
           href="https://www.youtube.com/@awesomeyadavji1032"
           target="_blank"
@@ -78,16 +79,6 @@ function Navbar() {
         >
           <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-red-600 hover:scale-125">
             <BsYoutube />
-          </li>
-        </a>
-
-        <a
-          href="https://www.instagram.com/satish521999"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-orange-700 hover:scale-125">
-            <BsInstagram />
           </li>
         </a>
 
@@ -102,14 +93,26 @@ function Navbar() {
         </a>
 
         <a
-          href="https://www.facebook.com/profile.php?id=100062336089915&mibextid=ZbWKwL"
+          href="https://www.linkedin.com/in/yadav-satish-dev"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn"
         >
-          <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-blue-700 hover:scale-125">
-            <BsFacebook />
+          <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-[#0a66c2] hover:scale-125">
+            <BsLinkedin />
           </li>
         </a>
+
+        <li>
+          <a
+            href={RESUME_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block rounded-lg border border-indigo-600 px-3 py-1 text-sm transition-all duration-300 hover:bg-indigo-600"
+          >
+            Resume
+          </a>
+        </li>
       </ul>
 
       {
@@ -173,6 +176,26 @@ function Navbar() {
           </a>
         </ul>
 
+        <div className="flex flex-col gap-3">
+          <a
+            href={RESUME_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={handleMenuReaction}
+            className="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-indigo-600 px-3 py-2 text-sm"
+          >
+            <BsEye /> View Resume
+          </a>
+          <a
+            href={RESUME_URL}
+            download={RESUME_FILE_NAME}
+            onClick={handleMenuReaction}
+            className="flex items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-indigo-600 px-3 py-2 text-sm"
+          >
+            <BsDownload /> Download
+          </a>
+        </div>
+
         <ul className="flex flex-wrap gap-5">
           <a
             href="https://www.youtube.com/@awesomeyadavji1032"
@@ -181,16 +204,6 @@ function Navbar() {
           >
             <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-red-600 hover:scale-125">
               <BsYoutube />
-            </li>
-          </a>
-
-          <a
-            href="https://www.instagram.com/satish521999"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-orange-600 hover:scale-125">
-              <BsInstagram />
             </li>
           </a>
 
@@ -205,12 +218,13 @@ function Navbar() {
           </a>
 
           <a
-            href="https://www.facebook.com/profile.php?id=100062336089915&mibextid=ZbWKwL"
+            href="https://www.linkedin.com/in/yadav-satish-dev"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="LinkedIn"
           >
-            <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-blue-700 hover:scale-125">
-              <BsFacebook />
+            <li className="cursor-pointer opacity-70 transition-all duration-300 hover:opacity-100 text-xl hover:text-[#0a66c2] hover:scale-125">
+              <BsLinkedin />
             </li>
           </a>
         </ul>
